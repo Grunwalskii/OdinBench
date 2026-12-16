@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../App/DeviceBinding.cs" Link="DeviceBinding.cs" />
+    <ProjectReference Include="../Capture/Capture.csproj" />
+    <Compile Include="../Capture/WindowTracker.cs" />
+    <Compile Include="../App/RunLog.cs;../App/Pacing.cs;../App/FrameStatistics.cs;../App/NeuralScale.cs;../App/ContainerExport.cs;../App/ContainerReader.cs" />
+  </ItemGroup>
+</Project>
